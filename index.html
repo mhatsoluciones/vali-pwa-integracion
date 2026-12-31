@@ -19,140 +19,54 @@
     href="./manifest.json"
   >
 
-  <title>VALI Control - Integración Android</title>
+  <title>VALI Control</title>
 
   <style>
-    /* ==========================================
-       CONFIGURACIÓN GENERAL
-       ========================================== */
+    /* =====================================================
+       VALI CONTROL
+       PANTALLA DE BIENVENIDA PWA
+       ===================================================== */
+
+    :root {
+      --azul: #12395b;
+      --azul-oscuro: #082846;
+      --verde: #07815c;
+      --verde-claro: #4cc66a;
+      --fondo: #eef6fc;
+      --texto: #183047;
+    }
+
+    /* =====================================================
+       1. CONFIGURACIÓN GENERAL
+       ===================================================== */
 
     * {
       box-sizing: border-box;
     }
 
+    html,
     body {
+      width: 100%;
+      min-height: 100%;
       margin: 0;
-      min-height: 100vh;
-      padding: 24px;
-
-      display: flex;
-      align-items: center;
-      justify-content: center;
-
-      background: #f2f6fa;
-      color: #12395b;
+      padding: 0;
 
       font-family: Arial, sans-serif;
     }
 
-    /* ==========================================
-       TARJETA PRINCIPAL
-       ========================================== */
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
 
-    .tarjeta {
-      width: 100%;
-      max-width: 400px;
+      display: flex;
+      flex-direction: column;
 
-      padding: 30px 20px;
+      background:
+        linear-gradient(
+          160deg,
+          #eaf6ff 0%,
+          #f5faff 55%,
+          #e4f3fb 100%
+        );
 
-      background: #ffffff;
-      border-radius: 15px;
-
-      text-align: center;
-
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-    }
-
-    h1 {
-      margin: 0 0 12px;
-      color: #07815c;
-      font-size: 28px;
-    }
-
-    h2 {
-      margin: 0 0 20px;
-      font-size: 20px;
-    }
-
-    p {
-      font-size: 14px;
-      line-height: 1.6;
-    }
-
-    /* ==========================================
-       BOTÓN DE ACCESO
-       ========================================== */
-
-    .boton {
-      display: block;
-      width: 100%;
-
-      margin-top: 25px;
-      padding: 15px;
-
-      background: #07815c;
-      color: #ffffff;
-
-      border: none;
-      border-radius: 9px;
-
-      font-size: 15px;
-      font-weight: bold;
-      text-decoration: none;
-
-      cursor: pointer;
-    }
-
-    .boton:active {
-      background: #056b4c;
-    }
-
-    /* ==========================================
-       INFORMACIÓN
-       ========================================== */
-
-    .nota {
-      margin-top: 20px;
-
-      color: #647e92;
-
-      font-size: 12px;
-      line-height: 1.5;
-    }
-
-  </style>
-
-</head>
-
-<body>
-
-  <main class="tarjeta">
-
-    <h1>VALI Control</h1>
-
-    <h2>Integración Android</h2>
-
-    <p>
-      Prueba de acceso a VALI Control
-      desde nuestra aplicación instalada.
-    </p>
-
-    <a
-      class="boton"
-      href="https://script.google.com/macros/s/AKfycbwlFB7SChqjg-DOmh1FuIQrQ9AaWmvriohd4NmKnIXktWEzkps-fPdYvmtDomwdr_-j/exec"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      ABRIR VALI CONTROL
-    </a>
-
-    <p class="nota">
-      Laboratorio de integración.
-      No modifica la aplicación original.
-    </p>
-
-  </main>
-
-</body>
-
-</html>
+      
