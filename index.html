@@ -19,6 +19,12 @@
     href="./manifest.json"
   >
 
+  <link
+    rel="icon"
+    type="image/png"
+    href="./Icono%20VALI%20192.png"
+  >
+
   <title>VALI Control</title>
 
   <style>
@@ -61,12 +67,417 @@
       display: flex;
       flex-direction: column;
 
-      background:
-        linear-gradient(
-          160deg,
-          #eaf6ff 0%,
-          #f5faff 55%,
-          #e4f3fb 100%
-        );
+      background: linear-gradient(
+        160deg,
+        #eaf6ff 0%,
+        #f5faff 55%,
+        #e4f3fb 100%
+      );
 
-      
+      color: var(--texto);
+    }
+
+    /* =====================================================
+       2. ENCABEZADO
+       ===================================================== */
+
+    .encabezado {
+      flex-shrink: 0;
+
+      min-height: 68px;
+      padding: 16px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      background: linear-gradient(
+        90deg,
+        var(--azul-oscuro),
+        var(--azul)
+      );
+
+      color: #ffffff;
+
+      text-align: center;
+      font-size: 19px;
+      font-weight: bold;
+      letter-spacing: 0.6px;
+    }
+
+    /* =====================================================
+       3. CONTENIDO PRINCIPAL
+       ===================================================== */
+
+    .contenido {
+      flex: 1;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      padding: 28px 18px;
+    }
+
+    /* =====================================================
+       4. TARJETA DE BIENVENIDA
+       ===================================================== */
+
+    .tarjeta {
+      width: 100%;
+      max-width: 410px;
+
+      padding: 32px 24px;
+
+      background: #ffffff;
+
+      border: 1px solid #e0e9f0;
+      border-radius: 24px;
+
+      text-align: center;
+
+      box-shadow: 0 8px 28px rgba(
+        18,
+        57,
+        91,
+        0.10
+      );
+    }
+
+    /* =====================================================
+       5. LOGOTIPO
+       ===================================================== */
+
+    .logotipo {
+      display: block;
+
+      width: 150px;
+      height: 150px;
+
+      margin: 0 auto 22px;
+
+      object-fit: contain;
+    }
+
+    /* =====================================================
+       6. TÍTULOS
+       ===================================================== */
+
+    h1 {
+      margin: 0 0 12px;
+
+      color: var(--azul-oscuro);
+
+      font-size: 30px;
+      font-weight: 700;
+    }
+
+    .subtitulo {
+      margin: 0;
+
+      color: #65717b;
+
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    /* =====================================================
+       7. SEPARADOR
+       ===================================================== */
+
+    .separador {
+      width: 70px;
+      height: 5px;
+
+      margin: 25px auto;
+
+      background: var(--verde);
+      border-radius: 5px;
+    }
+
+    /* =====================================================
+       8. BOTÓN DE INGRESO
+       ===================================================== */
+
+    .boton {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+
+      width: 100%;
+      min-height: 54px;
+
+      padding: 14px 18px;
+
+      background: linear-gradient(
+        90deg,
+        #07815c,
+        #079b57
+      );
+
+      color: #ffffff;
+
+      border: none;
+      border-radius: 11px;
+
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+      font-weight: bold;
+
+      text-decoration: none;
+      cursor: pointer;
+
+      transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+    }
+
+    .boton:hover {
+      background: #056b4c;
+    }
+
+    .boton:active {
+      transform: scale(0.98);
+    }
+
+    .boton:focus-visible {
+      outline: 3px solid var(--azul);
+      outline-offset: 3px;
+    }
+
+    .icono-ingresar {
+      width: 23px;
+      height: 23px;
+      flex-shrink: 0;
+    }
+
+    /* =====================================================
+       9. DECORACIÓN INFERIOR
+       ===================================================== */
+
+    .franja-decorativa {
+      position: relative;
+
+      height: 42px;
+      flex-shrink: 0;
+
+      overflow: hidden;
+
+      background: var(--azul);
+    }
+
+    .franja-decorativa::before {
+      content: "";
+
+      position: absolute;
+
+      width: 120%;
+      height: 65px;
+
+      left: -10%;
+      top: -48px;
+
+      background: var(--verde-claro);
+
+      border-radius: 50%;
+    }
+
+    .franja-decorativa::after {
+      content: "";
+
+      position: absolute;
+
+      width: 120%;
+      height: 55px;
+
+      left: -10%;
+      top: -45px;
+
+      background: #e4f3fb;
+
+      border-radius: 50%;
+    }
+
+    /* =====================================================
+       10. PIE DE PÁGINA
+       ===================================================== */
+
+    .pie {
+      flex-shrink: 0;
+
+      padding: 15px 10px;
+
+      background: var(--azul);
+      color: #ffffff;
+
+      text-align: center;
+
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    /* =====================================================
+       11. ADAPTACIÓN A MÓVILES
+       ===================================================== */
+
+    @media (max-width: 380px) {
+
+      .encabezado {
+        min-height: 58px;
+        font-size: 17px;
+      }
+
+      .contenido {
+        padding: 18px 14px;
+      }
+
+      .tarjeta {
+        padding: 26px 18px;
+        border-radius: 20px;
+      }
+
+      .logotipo {
+        width: 125px;
+        height: 125px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      .subtitulo {
+        font-size: 13px;
+      }
+
+      .pie {
+        font-size: 10px;
+      }
+
+    }
+
+    /* =====================================================
+       12. PANTALLAS DE POCA ALTURA
+       ===================================================== */
+
+    @media (max-height: 620px) {
+
+      .contenido {
+        padding-top: 15px;
+        padding-bottom: 15px;
+      }
+
+      .tarjeta {
+        padding-top: 20px;
+        padding-bottom: 20px;
+      }
+
+      .logotipo {
+        width: 95px;
+        height: 95px;
+        margin-bottom: 12px;
+      }
+
+      .separador {
+        margin: 15px auto;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ===================================================
+       ENCABEZADO
+       =================================================== -->
+
+  <header class="encabezado">
+    VALI CONTROL
+  </header>
+
+  <!-- ===================================================
+       CONTENIDO PRINCIPAL
+       =================================================== -->
+
+  <main class="contenido">
+
+    <section class="tarjeta">
+
+      <!-- LOGOTIPO ORIGINAL -->
+
+      <img
+        class="logotipo"
+        src="./Icono%20VALI%20512.png"
+        alt="Logotipo de VALI Control"
+      >
+
+      <!-- IDENTIFICACIÓN -->
+
+      <h1>VALI Control</h1>
+
+      <p class="subtitulo">
+        Sistema de Control de Revisiones
+      </p>
+
+      <!-- SEPARADOR -->
+
+      <div
+        class="separador"
+        aria-hidden="true"
+      ></div>
+
+      <!-- BOTÓN DE INGRESO -->
+
+      <a
+        class="boton"
+        href="https://script.google.com/macros/s/AKfycbwlFB7SChqjg-DOmh1FuIQrQ9AaWmvriohd4NmKnIXktWEzkps-fPdYvmtDomwdr_-j/exec"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+
+        <svg
+          class="icono-ingresar"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M10 17l5-5-5-5"></path>
+          <path d="M15 12H3"></path>
+          <path d="M12 3h7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7"></path>
+        </svg>
+
+        INGRESAR
+
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- ===================================================
+       FRANJA DECORATIVA
+       =================================================== -->
+
+  <div
+    class="franja-decorativa"
+    aria-hidden="true"
+  ></div>
+
+  <!-- ===================================================
+       PIE DE PÁGINA
+       =================================================== -->
+
+  <footer class="pie">
+    VALI Control | Sistema de Control de Revisiones
+  </footer>
+
+</body>
+
+</html>
