@@ -14,44 +14,112 @@
     content="#12395b"
   >
 
-  <title>VALI Control - PWA Prueba</title>
-
-  <!-- Manifiesto de la aplicación -->
   <link
     rel="manifest"
     href="./manifest.json"
   >
 
+  <title>VALI Control - Integración Android</title>
+
   <style>
-    body {
-      margin: 0;
-      padding: 30px 20px;
-      font-family: Arial, sans-serif;
-      background: #f2f6fa;
-      color: #12395b;
-      text-align: center;
+    /* ==========================================
+       CONFIGURACIÓN GENERAL
+       ========================================== */
+
+    * {
+      box-sizing: border-box;
     }
 
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 24px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      background: #f2f6fa;
+      color: #12395b;
+
+      font-family: Arial, sans-serif;
+    }
+
+    /* ==========================================
+       TARJETA PRINCIPAL
+       ========================================== */
+
     .tarjeta {
+      width: 100%;
       max-width: 400px;
-      margin: 60px auto;
+
       padding: 30px 20px;
+
       background: #ffffff;
       border-radius: 15px;
+
+      text-align: center;
+
       box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
     }
 
     h1 {
+      margin: 0 0 12px;
       color: #07815c;
+      font-size: 28px;
     }
 
-    .estado {
-      margin-top: 25px;
-      padding: 12px;
-      background: #e3f5eb;
-      border-radius: 8px;
-      font-weight: bold;
+    h2 {
+      margin: 0 0 20px;
+      font-size: 20px;
     }
+
+    p {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    /* ==========================================
+       BOTÓN DE ACCESO
+       ========================================== */
+
+    .boton {
+      display: block;
+      width: 100%;
+
+      margin-top: 25px;
+      padding: 15px;
+
+      background: #07815c;
+      color: #ffffff;
+
+      border: none;
+      border-radius: 9px;
+
+      font-size: 15px;
+      font-weight: bold;
+      text-decoration: none;
+
+      cursor: pointer;
+    }
+
+    .boton:active {
+      background: #056b4c;
+    }
+
+    /* ==========================================
+       INFORMACIÓN
+       ========================================== */
+
+    .nota {
+      margin-top: 20px;
+
+      color: #647e92;
+
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
   </style>
 
 </head>
@@ -62,15 +130,26 @@
 
     <h1>VALI Control</h1>
 
-    <h2>Prueba PWA Android</h2>
+    <h2>Integración Android</h2>
 
     <p>
-      Página independiente alojada en GitHub Pages.
+      Prueba de acceso a VALI Control
+      desde nuestra aplicación instalada.
     </p>
 
-    <div class="estado">
-      Manifiesto PWA conectado
-    </div>
+    <a
+      class="boton"
+      href="https://script.google.com/macros/s/AKfycbwlFB7SChqjg-DOmh1FuIQrQ9AaWmvriohd4NmKnIXktWEzkps-fPdYvmtDomwdr_-j/exec"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      ABRIR VALI CONTROL
+    </a>
+
+    <p class="nota">
+      Laboratorio de integración.
+      No modifica la aplicación original.
+    </p>
 
   </main>
 
